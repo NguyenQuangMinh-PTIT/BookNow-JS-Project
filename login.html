@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng nhập - BOOKNOW</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="h-screen flex items-center justify-center relative overflow-hidden">
+
+    <div class="absolute top-0 left-0 w-full h-full overflow-hidden -z-10">
+        <div class="absolute -top-[20%] -left-[10%] w-[50%] h-[50%] bg-fuchsia-900/30 blur-[120px] rounded-full"></div>
+        <div class="absolute bottom-[10%] -right-[10%] w-[40%] h-[40%] bg-blue-900/20 blur-[100px] rounded-full"></div>
+    </div>
+
+    <div class="w-full max-w-4xl flex flex-col md:flex-row items-center gap-10 p-6">
+        
+        <div class="flex-1 text-center md:text-left mb-10 md:mb-0">
+            <h1 class="text-6xl font-bold font-serif mb-4 tracking-wide">BOOKNOW</h1>
+            <p class="text-xl text-gray-400">Hệ thống Quản lý Khách sạn</p>
+        </div>
+
+        <div class="card-bg p-8 flex-1 rounded-2xl border border-gray-800 shadow-2xl w-full max-w-md">
+            <h2 class="text-2xl font-bold font-serif mb-2">Đăng nhập</h2>
+            <p class="text-gray-400 text-sm mb-8">Nhập thông tin tài khoản của bạn</p>
+
+            <div id="login-error-msg" class="hidden bg-red-900/30 border border-red-500 text-red-400 text-sm p-3 rounded-lg mb-4 text-center">
+                Sai tài khoản hoặc mật khẩu!
+            </div>
+
+            <form id="login-form" class="flex flex-col gap-5">
+                <div>
+                    <label for="input-username" class="block text-sm font-medium text-gray-300 mb-2">Tên đăng nhập / Email</label>
+                    <input type="text" id="input-username" placeholder="Nhập tài khoản..." 
+                        class="input-bg w-full px-4 py-3 rounded-lg border border-gray-700 focus:outline-none focus:border-fuchsia-500 text-white placeholder-gray-600 transition-colors" required>
+                </div>
+
+                <div>
+                    <label for="input-password" class="block text-sm font-medium text-gray-300 mb-2">Mật khẩu</label>
+                    <input type="password" id="input-password" placeholder="••••••••" 
+                        class="input-bg w-full px-4 py-3 rounded-lg border border-gray-700 focus:outline-none focus:border-fuchsia-500 text-white placeholder-gray-600 transition-colors" required>
+                </div>
+
+                <button type="submit" id="btn-submit-login" class="btn-primary mt-2 w-full py-3 rounded-lg text-white font-bold text-lg shadow-lg transition-transform active:scale-[0.98]">
+                    Đăng nhập
+                </button>
+            </form>
+
+            <p class="text-center text-sm text-gray-400 mt-6">
+                Chưa có tài khoản? <a href="#" id="link-to-register" class="text-fuchsia-400 hover:text-fuchsia-300 font-medium">Đăng ký ngay</a>
+            </p>
+
+            <div class="mt-8 p-4 bg-gray-900/50 rounded-lg border border-gray-800 text-xs text-gray-400">
+                <p class="font-bold text-gray-300 mb-2">Tài khoản Demo dành cho JS Test:</p>
+                <div class="grid grid-cols-2 gap-2">
+                    <p>Admin: <br><span class="text-white">admin / 123</span></p>
+                    <p>Khách: <br><span class="text-white">guest / 123</span></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
